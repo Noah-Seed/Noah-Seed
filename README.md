@@ -3,7 +3,7 @@
 </h3>
 
 <p align="center">
-  <img src="./assets/coding-retro.svg" alt="Coding" width="460" />
+  <img src="./assets/coding-pixel.jpg" alt="Coding" width="540" />
 </p>
 
 <p align="center">
