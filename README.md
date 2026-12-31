@@ -2,15 +2,12 @@
   <img src="./assets/hero-sparks.jpg" alt="Noah-Seed — Catching Sparks in Code" width="100%" />
 </p>
 
-> Hey, I'm Noah — you can also call me by my Chinese name, ZhangZhaoBo.
->
-> Three years ago, I stumbled into the world of computer science without really knowing what I was getting into. 
->
-> Even now, I can't quite say whether that choice came from passion or pragmatism. Yet with every line of code I've written, I've slowly found my own answer:
->
-> Great ideas are fleeting, and code is the best way to hold onto them. Before those sparks fade away, I want to build them into reality with my own hands.
->
-> Welcome to my little corner of code — a collection of my proof against forgetting.
+<div align="center">
+  <p><em>Hey, I'm <strong>Noah</strong> — you can also call me by my Chinese name, <strong>ZhangZhaoBo</strong>.</em></p>
+  <p><em>Three years ago, I stumbled into the world of computer science without really knowing what I was getting into.<br />Even now, I can't quite say whether that choice came from passion or pragmatism.<br />Yet with every line of code I've written, I've slowly found my own answer:</em></p>
+  <p><em>Great ideas are fleeting, and code is the best way to hold onto them.<br />Before those sparks fade away, I want to build them into reality with my own hands.</em></p>
+  <p><em>Welcome to my little corner of code — a collection of my <strong>proof against forgetting</strong>.</em></p>
+</div>
 
 <p align="center">
   <a href="https://github.com/Noah-Seed">
