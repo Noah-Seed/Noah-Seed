@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <code>NOAH-SEED</code> · <strong>Java 后端工程师</strong> · 专注于高并发架构、JVM 底层原理与分布式系统
+  <code>NOAH-SEED</code> · <strong>Java Backend Engineer</strong> · High-Concurrency Systems, JVM Internals &amp; Distributed Architecture
 </p>
 
 <p align="center">
@@ -26,11 +26,11 @@
 
 <br />
 
-| 项目 | 核心方向 | 技术关键词 |
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[JVM-From_Shallow_To_Deep](https://github.com/Noah-Seed/JVM-From_Shallow_To_Deep)** | JVM 内存模型、类加载机制、GC 算法与性能调优实战 | `JVM` `GC` `Bytecode` |
-| **[JUC-deep-dive](https://github.com/Noah-Seed/JUC-deep-dive)** | Java 高并发编程源码拆解：AQS、CAS、线程池与并发容器 | `JUC` `AQS` `Concurrency` |
-| **[UniLink-Social-App](https://github.com/Noah-Seed/UniLink-Social-App)** | 高并发后端社交应用：微服务架构、实时通信与异步消息驱动 | `Spring Boot` `Netty` `Redis` `MQ` |
+| **[JVM-From_Shallow_To_Deep](https://github.com/Noah-Seed/JVM-From_Shallow_To_Deep)** | Deep dive into JVM memory model, class loading, GC algorithms &amp; tuning | `JVM` `GC` `Bytecode` |
+| **[JUC-deep-dive](https://github.com/Noah-Seed/JUC-deep-dive)** | Java concurrency internals: AQS, CAS, thread pools &amp; concurrent collections | `JUC` `AQS` `Concurrency` |
+| **[UniLink-Social-App](https://github.com/Noah-Seed/UniLink-Social-App)** | High-concurrency social backend with microservices, real-time IM &amp; async MQ | `Spring Boot` `Netty` `Redis` `MQ` |
 
 <br />
 
