@@ -1,10 +1,16 @@
 <p align="center">
-  <img src="./assets/coding-pixel.jpg" alt="Noah-Seed Pixel Workspace" width="100%" />
+  <img src="./assets/hero-sparks.jpg" alt="Noah-Seed — Catching Sparks in Code" width="100%" />
 </p>
 
-<p align="center">
-  <code>NOAH-SEED</code> · <strong>Java Backend Engineer</strong> · High-Concurrency Systems, JVM Internals &amp; Distributed Architecture
-</p>
+> Hey, I'm Noah — you can also call me by my Chinese name, ZhangZhaoBo.
+>
+> Three years ago, I stumbled into the world of computer science without really knowing what I was getting into. 
+>
+> Even now, I can't quite say whether that choice came from passion or pragmatism. Yet with every line of code I've written, I've slowly found my own answer:
+>
+> Great ideas are fleeting, and code is the best way to hold onto them. Before those sparks fade away, I want to build them into reality with my own hands.
+>
+> Welcome to my little corner of code — a collection of my proof against forgetting.
 
 <p align="center">
   <a href="https://github.com/Noah-Seed">
