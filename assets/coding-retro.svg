@@ -1,0 +1,37 @@
+<svg width="460" height="240" viewBox="0 0 460 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="460" height="240" rx="14" fill="#1C1917"/>
+  <!-- Desk -->
+  <rect x="20" y="185" width="420" height="14" rx="4" fill="#44403C"/>
+  <!-- Retro Monitor -->
+  <rect x="85" y="42" width="168" height="122" rx="10" fill="#D6D3D1"/>
+  <rect x="97" y="54" width="144" height="92" rx="6" fill="#052E16"/>
+  <!-- Monitor Stand -->
+  <rect x="148" y="164" width="42" height="12" fill="#A8A29E"/>
+  <rect x="128" y="175" width="82" height="10" rx="3" fill="#78716C"/>
+  <!-- Glowing Green Code Lines -->
+  <rect x="108" y="66" width="64" height="5" rx="2" fill="#4ADE80"/>
+  <rect x="108" y="78" width="98" height="5" rx="2" fill="#22C55E" opacity="0.85"/>
+  <rect x="118" y="90" width="84" height="5" rx="2" fill="#4ADE80" opacity="0.75"/>
+  <rect x="118" y="102" width="106" height="5" rx="2" fill="#22C55E" opacity="0.9"/>
+  <rect x="108" y="114" width="52" height="5" rx="2" fill="#4ADE80" opacity="0.8"/>
+  <rect x="108" y="126" width="76" height="5" rx="2" fill="#86EFAC">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Keyboard -->
+  <polygon points="105,185 235,185 245,193 95,193" fill="#E7E5E4"/>
+  <!-- Developer Silhouette (back view) -->
+  <ellipse cx="325" cy="96" rx="34" ry="36" fill="#292524"/>
+  <path d="M272 185C272 146 295 128 325 128C355 128 378 146 378 185H272Z" fill="#3B82F6"/>
+  <!-- Chair -->
+  <rect x="282" y="150" width="86" height="75" rx="16" fill="#57534E"/>
+  <rect x="292" y="160" width="66" height="58" rx="10" fill="#78716C"/>
+  <!-- Coffee Mug -->
+  <rect x="46" y="158" width="22" height="27" rx="4" fill="#F59E0B"/>
+  <path d="M68 164H74C76.2 164 78 165.8 78 168V175C78 177.2 76.2 179 74 179H68" stroke="#F59E0B" stroke-width="3"/>
+  <path d="M52 150C52 145 56 144 56 139" stroke="#A8A29E" stroke-width="2" stroke-linecap="round">
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M61 151C61 146 65 145 65 140" stroke="#A8A29E" stroke-width="2" stroke-linecap="round">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite"/>
+  </path>
+</svg>
