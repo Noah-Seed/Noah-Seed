@@ -20,15 +20,11 @@
   <img src="./assets/pixel-divider.svg" alt="divider" width="100%" />
 </p>
 
-### 🧱 3D 像素贡献日历
-
 <p align="center">
   <img src="./assets/isocalendar.svg" alt="3D Isometric Contributions" />
 </p>
 
----
-
-### 📦 核心项目与技术沉淀
+<br />
 
 | 项目 | 核心方向 | 技术关键词 |
 | :--- | :--- | :--- |
@@ -36,9 +32,7 @@
 | **[JUC-deep-dive](https://github.com/Noah-Seed/JUC-deep-dive)** | Java 高并发编程源码拆解：AQS、CAS、线程池与并发容器 | `JUC` `AQS` `Concurrency` |
 | **[UniLink-Social-App](https://github.com/Noah-Seed/UniLink-Social-App)** | 高并发后端社交应用：微服务架构、实时通信与异步消息驱动 | `Spring Boot` `Netty` `Redis` `MQ` |
 
----
-
-### 🛠️ 技术栈
+<br />
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -58,9 +52,7 @@
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
 </p>
 
----
-
-### 📊 数据看板
+<br />
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Noah-Seed&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
